@@ -1,0 +1,806 @@
+[
+  {
+    "id": "7c25063",
+    "tag": "section",
+    "classes": "elementor-section elementor-top-section elementor-element elementor-element-7c25063 elementor-section-full_width elementor-section-stretched elementor-section-height-default elementor-section-height-default",
+    "heading": "Silicon Design at Every Layer",
+    "texts": [
+      "From RTL to GDSII \u2014 we design, verify, and deliver silicon-ready ICs on AWS Cloud EDA infrastructure"
+    ],
+    "list": [
+      "\u2726 Tape-out Ready",
+      "\u2726 AWS Cloud EDA",
+      "\u2726 49+ Project Types",
+      "\u2726 AI-Accelerated Design",
+      "\u2726 Tape-out Ready",
+      "\u2726 AWS Cloud EDA",
+      "\u2726 49+ Project Types",
+      "\u2726 AI-Accelerated Design"
+    ],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "3b43718",
+    "tag": "section",
+    "classes": "elementor-section elementor-top-section elementor-element elementor-element-3b43718 elementor-section-full_width elementor-section-stretched elementor-section-height-default elementor-section-height-default",
+    "heading": "Engineering the Future of Silicon Innovation",
+    "texts": [],
+    "list": [],
+    "images": [
+      "https://batechdemo.in/celvvio/wp-content/uploads/2026/06/about-us.webp",
+      "https://batechdemo.in/celvvio/wp-content/uploads/2026/06/about-us.webp"
+    ],
+    "children": []
+  },
+  {
+    "id": "442e9b8",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-442e9b8 e-con-full e-flex e-con e-parent",
+    "heading": "Full-Spectrum VLSI Services",
+    "texts": [
+      "From transistor-level analog to RTL verification \u2014 we handle every stage of chip design."
+    ],
+    "list": [],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "d46c1ed",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-d46c1ed e-con e-atomic-element e-flexbox-base e-d46c1ed-e455c01",
+    "heading": "Analog Design",
+    "texts": [],
+    "list": [],
+    "images": [],
+    "children": [
+      {
+        "id": "6bf992c",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-6bf992c e-con e-atomic-element e-flexbox-base e-6bf992c-d6d7b14 card_hover",
+        "heading": "Analog Design",
+        "texts": [
+          "Schematic design, simulation, and optimization of analog circuits including amplifiers, PLLs, ADCs, DACs, and bandgap references."
+        ],
+        "list": [],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Analog-Design-rpdjgqff5b3hl8twawe0yjsvj2isdb5u7az86c43b8.webp"
+        ],
+        "children": [
+          {
+            "id": "d5ff04b",
+            "tag": "div",
+            "classes": "elementor-element elementor-element-d5ff04b e-con-full e-flex e-con e-parent",
+            "heading": "SPICE",
+            "texts": [],
+            "list": [],
+            "images": [],
+            "children": [
+              {
+                "id": "de1f639",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-de1f639 e-con-full e-flex e-con e-child",
+                "heading": "SPICE",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              },
+              {
+                "id": "18700ab",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-18700ab e-con-full e-flex e-con e-child",
+                "heading": "Cadence",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              },
+              {
+                "id": "215e1d2",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-215e1d2 e-con-full e-flex e-con e-child",
+                "heading": "Spectre",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "547e5dd",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-547e5dd e-con e-atomic-element e-flexbox-base card_hover e-547e5dd-0d44f05",
+        "heading": "Digital Design",
+        "texts": [
+          "RTL design, synthesis, timing closure, and STA for complex digital blocks and SoC architectures at advanced nodes."
+        ],
+        "list": [],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Digital-Design-rpdksb1d1g7x6rq8igoa5jmpv41jxu0s2rlwkhksec.webp"
+        ],
+        "children": [
+          {
+            "id": "e381b47",
+            "tag": "div",
+            "classes": "elementor-element elementor-element-e381b47 e-con-full e-flex e-con e-parent",
+            "heading": "Verilog",
+            "texts": [],
+            "list": [],
+            "images": [],
+            "children": [
+              {
+                "id": "22b39f8",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-22b39f8 e-con-full e-flex e-con e-child",
+                "heading": "Verilog",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              },
+              {
+                "id": "e266c83",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-e266c83 e-con-full e-flex e-con e-child",
+                "heading": "VHDL",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              },
+              {
+                "id": "cf26bbd",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-cf26bbd e-con-full e-flex e-con e-child",
+                "heading": "Synopsys",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f0762f2",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-f0762f2 e-con e-atomic-element e-flexbox-base card_hover e-f0762f2-995308e",
+        "heading": "Mixed-Signal Design",
+        "texts": [
+          "Bridging analog and digital domains with co-simulation, interface design, and mixed-signal verification flows."
+        ],
+        "list": [],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Semiconductor-physical-design-workstation-rpdks2ktbxwcaa2ivv0n13rkin790k371lqj8zxbyc.webp"
+        ],
+        "children": [
+          {
+            "id": "20d5b6c",
+            "tag": "div",
+            "classes": "elementor-element elementor-element-20d5b6c e-con-full e-flex e-con e-parent",
+            "heading": "AMS",
+            "texts": [],
+            "list": [],
+            "images": [],
+            "children": [
+              {
+                "id": "6738595",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-6738595 e-con-full e-flex e-con e-child",
+                "heading": "AMS",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              },
+              {
+                "id": "a8f405d",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-a8f405d e-con-full e-flex e-con e-child",
+                "heading": "Virtuoso",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              },
+              {
+                "id": "7dfa030",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-7dfa030 e-con-full e-flex e-con e-child",
+                "heading": "Co-sim",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8d575b3",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-8d575b3 e-flex e-con-boxed e-con e-parent",
+    "heading": "Featured Projects",
+    "texts": [
+      "A selection of VLSI design engagements across process nodes and design disciplines."
+    ],
+    "list": [],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "e26b412",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-e26b412 e-flex e-con-boxed e-con e-parent",
+    "heading": "Low-Power PLL for IoT SoC",
+    "texts": [
+      "Designed a fractional-N PLL targeting sub-1mW operation for a wireless IoT chip. Delivered schematic, layout, and post-layout simulation reports with full DRC/LVS sign-off.",
+      "RTL design and physical implementation of a 10Gbps SerDes transceiver block. Achieved timing closure at target frequency with optimized power delivery network.",
+      "Full custom analog design of a successive approximation ADC achieving 12-bit resolution at 5MSPS. Included comparator, DAC array, and digital control logic."
+    ],
+    "list": [],
+    "images": [
+      "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Low-Power-PLL-for-IoT-SoC-rpdkrytgklr6zu7zhte4r4pq53ps5ro9p34lbw2wn8.webp",
+      "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/High-Speed-SerDes-PHY-rpdksfqjzmecstjer0pf00g0u1ee0bjfrevbyvdtj8.webp",
+      "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/12-bit-SAR-ADC-rpdks95ons5cjjsytfv10k3socatiftbeiaxlxnkqs.webp",
+      "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Low-Power-PLL-for-IoT-SoC-rpdkrytgklr6zu7zhte4r4pq53ps5ro9p34lbw2wn8.webp",
+      "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/High-Speed-SerDes-PHY-rpdksfqjzmecstjer0pf00g0u1ee0bjfrevbyvdtj8.webp",
+      "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/12-bit-SAR-ADC-rpdks95ons5cjjsytfv10k3socatiftbeiaxlxnkqs.webp"
+    ],
+    "children": []
+  },
+  {
+    "id": "6ce715a",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-6ce715a e-con-full e-flex e-con e-child",
+    "heading": "Design & Testing Labs",
+    "texts": [
+      "State-of-the-art workstations and test equipment powering every project we deliver."
+    ],
+    "list": [],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "0ef7612",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-0ef7612 e-con e-atomic-element e-flexbox-base e-0ef7612-bfd33e4",
+    "heading": "Design Lab",
+    "texts": [],
+    "list": [],
+    "images": [],
+    "children": [
+      {
+        "id": "c6724fa",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-c6724fa e-con e-atomic-element e-flexbox-base card_hover e-c6724fa-8376639",
+        "heading": "Design Lab",
+        "texts": [
+          "EDA Design Workstations",
+          "High-performance Linux workstations running Cadence Virtuoso, Synopsys DC, and Innovus for schematic, layout, and synthesis workflows."
+        ],
+        "list": [],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/EDA-Design-Workstations-rpdksduvlybs5lm51zw5v0x3n9nnkxbz35kd0bglvo.webp"
+        ],
+        "children": [
+          {
+            "id": "a51ccef",
+            "tag": "div",
+            "classes": "elementor-element elementor-element-a51ccef e-flex e-con-boxed e-con e-parent",
+            "heading": "Design Lab",
+            "texts": [],
+            "list": [],
+            "images": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "24b8d0d",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-24b8d0d e-con e-atomic-element e-flexbox-base card_hover e-24b8d0d-9875384",
+        "heading": "Simulation Lab",
+        "texts": [
+          "Mixed-Signal Simulation Suite",
+          "Dedicated clusters for SPICE, Spectre, and AMS co-simulation \u2014 supporting corner analysis, Monte Carlo runs, and post-layout verification."
+        ],
+        "list": [],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/12-bit-SAR-ADC-rpdks95ons5cjjsytfv10k3socatiftbeiaxlxnkqs.webp"
+        ],
+        "children": [
+          {
+            "id": "3d063eb",
+            "tag": "div",
+            "classes": "elementor-element elementor-element-3d063eb e-flex e-con-boxed e-con e-parent",
+            "heading": "Simulation Lab",
+            "texts": [],
+            "list": [],
+            "images": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "e82fdf3",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-e82fdf3 e-con e-atomic-element e-flexbox-base card_hover e-e82fdf3-2b5bb78",
+        "heading": "Testing Lab",
+        "texts": [
+          "Hardware Validation & Test"
+        ],
+        "list": [],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Verification-UVM_SV-rpdks6c63a1hkpx29wn5b2tew6opvci4e4ch63rr9g.webp"
+        ],
+        "children": [
+          {
+            "id": "8fee20f",
+            "tag": "div",
+            "classes": "elementor-element elementor-element-8fee20f e-flex e-con-boxed e-con e-parent",
+            "heading": "Testing Lab",
+            "texts": [],
+            "list": [],
+            "images": [],
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "74684c5",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-74684c5 e-con-full e-flex e-con e-parent",
+    "heading": "Prototyping Lab",
+    "texts": [],
+    "list": [],
+    "images": [],
+    "children": [
+      {
+        "id": "4f00eff",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-4f00eff e-con-full card_hover e-flex e-con e-child",
+        "heading": "Prototyping Lab",
+        "texts": [
+          "FPGA Prototyping Bench"
+        ],
+        "list": [],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/FPGA-Prototyping-Bench-rpdjg4t4s49w67pat51lv799v7hcg9s0gbz24z05ac.webp"
+        ],
+        "children": [
+          {
+            "id": "9e6c2fa",
+            "tag": "div",
+            "classes": "elementor-element elementor-element-9e6c2fa e-con-full e-flex e-con e-child",
+            "heading": "Prototyping Lab",
+            "texts": [],
+            "list": [],
+            "images": [],
+            "children": [
+              {
+                "id": "0f66716",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-0f66716 e-con-full e-flex e-con e-child",
+                "heading": "Prototyping Lab",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              },
+              {
+                "id": "792f6dc",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-792f6dc e-con-full elementor-hidden-mobile e-flex e-con e-child",
+                "heading": null,
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "5c47644",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-5c47644 e-con-full card_hover e-flex e-con e-child",
+        "heading": "Compute Infrastructure",
+        "texts": [
+          "EDA Compute Cluster",
+          "On-premise and cloud compute clusters for parallel simulation, formal verification, and large-scale physical design runs."
+        ],
+        "list": [],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Low-Dropout-Regulator-Array-rpdksik2k4i7rnfbajxaphqem70hneumrstsep9n0k.webp"
+        ],
+        "children": [
+          {
+            "id": "ed6274a",
+            "tag": "div",
+            "classes": "elementor-element elementor-element-ed6274a e-con-full e-flex e-con e-child",
+            "heading": "Compute Infrastructure",
+            "texts": [],
+            "list": [],
+            "images": [],
+            "children": [
+              {
+                "id": "c0f1e33",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-c0f1e33 e-con-full e-flex e-con e-child",
+                "heading": "Compute Infrastructure",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              },
+              {
+                "id": "7a3f9c6",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-7a3f9c6 e-con-full elementor-hidden-mobile e-flex e-con e-child",
+                "heading": null,
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1b5bfcb",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-1b5bfcb e-con-full card_hover e-flex e-con e-child",
+        "heading": "Layout Lab",
+        "texts": [
+          "Physical Design Review Station",
+          "Large-format displays for full-chip layout review, DRC/LVS debug, and floorplan analysis using Cadence Virtuoso and Mentor Calibre."
+        ],
+        "list": [],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/UVM-Verification-Env-\u2013-DDR5-Controller-rpdks4ghplywxhzskvtw63ahpexzfyanpv1i7jujlw.webp"
+        ],
+        "children": [
+          {
+            "id": "765c709",
+            "tag": "div",
+            "classes": "elementor-element elementor-element-765c709 e-con-full e-flex e-con e-child",
+            "heading": "Layout Lab",
+            "texts": [],
+            "list": [],
+            "images": [],
+            "children": [
+              {
+                "id": "e236fa0",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-e236fa0 e-con-full e-flex e-con e-child",
+                "heading": "Layout Lab",
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              },
+              {
+                "id": "9f87ae7",
+                "tag": "div",
+                "classes": "elementor-element elementor-element-9f87ae7 e-con-full elementor-hidden-mobile e-flex e-con e-child",
+                "heading": null,
+                "texts": [],
+                "list": [],
+                "images": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6af1305",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-6af1305 e-flex e-con-boxed e-con e-parent",
+    "heading": "The People Behind Celvvio",
+    "texts": [
+      "Seasoned engineers with deep domain expertise across the full VLSI design stack.",
+      "Leads Celvio\u2019s vision and client strategy with deep expertise in analog and mixed-signal design. Drives technical excellence and global partnerships.",
+      "10+ years in RTL design, synthesis, and STA. Specializes in high-speed digital blocks and SoC integration across advanced nodes.",
+      "Builds robust UVM environments for complex IP blocks. Deep experience with constrained-random simulation and formal verification techniques."
+    ],
+    "list": [
+      "Analog Design",
+      "Mixed-Signal",
+      "Cadence",
+      "Leadership",
+      "Verilog",
+      "Synopsys DC",
+      "STA",
+      "SoC",
+      "Innovus",
+      "ICC2",
+      "Calibre",
+      "CTS",
+      "UVM",
+      "SystemVerilog",
+      "VCS",
+      "Formal",
+      "Analog Design",
+      "Mixed-Signal",
+      "Cadence",
+      "Leadership",
+      "Verilog",
+      "Synopsys DC",
+      "STA",
+      "SoC",
+      "Innovus",
+      "ICC2",
+      "Calibre",
+      "CTS",
+      "UVM",
+      "SystemVerilog",
+      "VCS",
+      "Formal"
+    ],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "67ce496",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-67ce496 e-con-full e-flex e-con e-parent",
+    "heading": "Serving Clients Worldwide",
+    "texts": [
+      "We work across time zones to deliver silicon solutions to top semiconductor markets."
+    ],
+    "list": [],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "7031b68",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-7031b68 e-con e-atomic-element e-flexbox-base e-7031b68-1c3d700",
+    "heading": "United States",
+    "texts": [],
+    "list": [],
+    "images": [],
+    "children": [
+      {
+        "id": "29fdbb8",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-29fdbb8 e-con e-atomic-element e-flexbox-base e-29fdbb8-33c43d6",
+        "heading": "United States",
+        "texts": [
+          "Serving fabless startups and established chipmakers across Silicon Valley, Austin, and Boston."
+        ],
+        "list": [
+          "Silicon Valley / San Jose",
+          "Austin, Texas",
+          "Boston / Cambridge",
+          "Seattle & Portland",
+          "Silicon Valley / San Jose",
+          "Austin, Texas",
+          "Boston / Cambridge",
+          "Seattle & Portland"
+        ],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/United-States-rpdjgmo2dyycaszcwuriokr15j1biiqwusda989o04.webp",
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/United-States-rpdjgmo2dyycaszcwuriokr15j1biiqwusda989o04.webp"
+        ],
+        "children": []
+      },
+      {
+        "id": "4a5a3bf",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-4a5a3bf e-con e-atomic-element e-flexbox-base e-4a5a3bf-319ffe9",
+        "heading": "Asia",
+        "texts": [],
+        "list": [
+          "Bangalore & Chennai, India",
+          "Hyderabad & Pune",
+          "Taiwan & Singapore",
+          "South Korea & Japan",
+          "Bangalore & Chennai, India",
+          "Hyderabad & Pune",
+          "Taiwan & Singapore",
+          "South Korea & Japan"
+        ],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Asia-rpdjeers91wyvy7eve88amwunrz4c8xq7sx0gpk4p0.webp",
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Asia-rpdjeers91wyvy7eve88amwunrz4c8xq7sx0gpk4p0.webp"
+        ],
+        "children": []
+      },
+      {
+        "id": "c7d3d10",
+        "tag": "div",
+        "classes": "elementor-element elementor-element-c7d3d10 e-con e-atomic-element e-flexbox-base e-c7d3d10-f593315",
+        "heading": "Europe",
+        "texts": [],
+        "list": [
+          "Germany (Munich, Dresden)",
+          "Netherlands (Eindhoven)",
+          "United Kingdom",
+          "Sweden & Finland",
+          "Germany (Munich, Dresden)",
+          "Netherlands (Eindhoven)",
+          "United Kingdom",
+          "Sweden & Finland"
+        ],
+        "images": [
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Europe-rpdjfrne4frvno8exzctwaktjta7gibrqiu9f3jnpg.webp",
+          "https://batechdemo.in/celvvio/wp-content/uploads/elementor/thumbs/Europe-rpdjfrne4frvno8exzctwaktjta7gibrqiu9f3jnpg.webp"
+        ],
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": "3866259",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-3866259 e-flex e-con-boxed e-con e-parent",
+    "heading": "Industry-Standard Tools",
+    "texts": [
+      "Proficient in the full suite of EDA tools used across the global semiconductor industry."
+    ],
+    "list": [],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "74c781d",
+    "tag": "section",
+    "classes": "elementor-section elementor-top-section elementor-element elementor-element-74c781d elementor-section-stretched elementor-section-full_width elementor-section-height-default elementor-section-height-default",
+    "heading": "Our Engagement Process",
+    "texts": [
+      "Understand your spec, timeline, and technology node requirements",
+      "Iterative design with regular reviews and simulation reports",
+      "Detailed SOW, IP protection agreement, and milestone planning",
+      "Functional, DRC, LVS, and timing sign-off",
+      "Handoff of design files, documentation, and post-delivery support"
+    ],
+    "list": [],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "93e834e",
+    "tag": "section",
+    "classes": "elementor-section elementor-top-section elementor-element elementor-element-93e834e elementor-section-stretched elementor-section-boxed elementor-section-height-default elementor-section-height-default",
+    "heading": "Built for Serious Silicon",
+    "texts": [
+      "We bring deep expertise and professionalism to every engagement.",
+      "We denounce with righteous indignation & dislike men who are so beguiled to righteous demorlized.",
+      "Hands-on experience from 180nm to 7nm FinFET, across TSMC, GlobalFoundries, UMC, and Samsung foundries.",
+      "Agile design sprints and dedicated teams ensure your milestones are met without compromise on quality.",
+      "Based in Chennai, India \u2014 we overlap with US, European, and Asian business hours for seamless collaboration.",
+      "Weekly status reports, simulation dashboards, and always-responsive project leads \u2014 no surprises.",
+      "World-class VLSI talent at competitive rates \u2014 ideal for startups and enterprises optimizing design budgets."
+    ],
+    "list": [],
+    "images": [
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s1-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s1-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s2-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s2-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s5-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s5-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s4-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s4-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s3-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s3-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s6-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s6-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s1-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s1-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s2-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s2-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s5-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s5-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s4-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s4-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s3-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s3-light.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s6-color.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/s6-light.png"
+    ],
+    "children": []
+  },
+  {
+    "id": "79e5256",
+    "tag": "section",
+    "classes": "elementor-section elementor-top-section elementor-element elementor-element-79e5256 elementor-section-stretched elementor-section-full_width elementor-section-height-default elementor-section-height-default",
+    "heading": "What Our Clients Say",
+    "texts": [
+      "We build long-term partnerships grounded in technical excellence and reliability.",
+      "Celvio delivered our PLL design ahead of schedule with exceptional simulation coverage. Their attention to corner cases and process variation was impressive.",
+      "The UVM environment they built for our DDR5 controller was production-grade. Clean code, thorough documentation, and responsive communication throughout.",
+      "We needed fast FPGA prototyping for our RISC-V core and Celvio delivered in 3 weeks. Great team, deep skills, and competitive pricing for Asia-Pacific clients."
+    ],
+    "list": [],
+    "images": [
+      "https://batechdemo.in/celvvio/wp-content/plugins/rselements/widgets/testimonial-slider//img/4.5.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/quote11.png",
+      "https://batechdemo.in/celvvio/wp-content/plugins/rselements/widgets/testimonial-slider//img/5.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/quote11.png",
+      "https://batechdemo.in/celvvio/wp-content/plugins/rselements/widgets/testimonial-slider//img/4.5.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/quote11.png",
+      "https://batechdemo.in/celvvio/wp-content/plugins/rselements/widgets/testimonial-slider//img/4.5.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/quote11.png",
+      "https://batechdemo.in/celvvio/wp-content/plugins/rselements/widgets/testimonial-slider//img/5.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/quote11.png",
+      "https://batechdemo.in/celvvio/wp-content/plugins/rselements/widgets/testimonial-slider//img/4.5.png",
+      "https://keenitsolutions.com/products/wordpress/braintech/wp-content/uploads/2021/01/quote11.png"
+    ],
+    "children": []
+  },
+  {
+    "id": "258a5c2",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-258a5c2 e-flex e-con-boxed e-con e-parent",
+    "heading": "AI-Powered VLSI Design",
+    "texts": [],
+    "list": [],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "d0d165a",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-d0d165a e-flex e-con-boxed e-con e-parent",
+    "heading": "Start Your Project in 3 Simple Steps",
+    "texts": [
+      "From first contact to project kickoff in under a week"
+    ],
+    "list": [
+      "Describe your block or design need",
+      "Share target PDK / technology node",
+      "Mention timeline and budget range",
+      "Sign NDA (we provide a standard template)",
+      "Technical approach & architecture",
+      "Fixed-price or T&M quote",
+      "Project schedule with milestones",
+      "Assigned engineering team intro",
+      "Dedicated project Slack/email channel",
+      "Weekly progress update & milestone reports",
+      "Simulation results & intermediate deliverables",
+      "Final tape-out ready GDSII delivery",
+      "Describe your block or design need",
+      "Share target PDK / technology node",
+      "Mention timeline and budget range",
+      "Sign NDA (we provide a standard template)",
+      "Technical approach & architecture",
+      "Fixed-price or T&M quote",
+      "Project schedule with milestones",
+      "Assigned engineering team intro",
+      "Dedicated project Slack/email channel",
+      "Weekly progress update & milestone reports",
+      "Simulation results & intermediate deliverables",
+      "Final tape-out ready GDSII delivery"
+    ],
+    "images": [],
+    "children": []
+  },
+  {
+    "id": "54c2970",
+    "tag": "div",
+    "classes": "elementor-element elementor-element-54c2970 e-flex e-con-boxed e-con e-parent",
+    "heading": "Our Engagement Process",
+    "texts": [],
+    "list": [],
+    "images": [],
+    "children": []
+  }
+]
